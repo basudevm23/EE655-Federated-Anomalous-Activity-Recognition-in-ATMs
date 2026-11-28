@@ -67,10 +67,6 @@ Open `EE655_Federated_Anomalous_Activity_Recognition_in_ATMs_Code.ipynb` in Goog
 
 ---
 
-## Team
-
-Madnoorkar Avanee Nagesh · Rishika Kumari · Norah Srivastava · Mangal Meena · Basudev Mohapatra
-
 ## References
 
 1. McMahan et al., *Communication-Efficient Learning of Deep Networks from Decentralized Data*, AISTATS 2017.
